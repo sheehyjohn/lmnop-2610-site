@@ -30,3 +30,19 @@
   to = "https://lmnop-2609-studio.netlify.app/studio/:splat"
   status = 200
   force = true
+
+# lmnop.app/sheehy.john, John's own link to the app (2026-12-18). A redirect, not a proxy: the
+# app is built to live at /studio (its assets, sign-in and installed apps all expect it), so a
+# copy served at another path would break. The link works; the address bar then says /studio.
+# Username addresses for everyone are a v2 card ("Username URLs").
+[[redirects]]
+  from = "/sheehy.john"
+  to = "/studio"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/sheehy.john/*"
+  to = "/studio"
+  status = 302
+  force = true
